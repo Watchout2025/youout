@@ -1,0 +1,27 @@
+{
+  "page": 1,
+  "perPage": 20,
+  "totalPages": 1,
+  "totalItems": 1,
+  "items": [
+    {
+      "id": "vid_2v4dqqsul0",
+      "title": "INDIA'S GOT LATENT SEASON 2 | WATCH NOW",
+      "slug": "indias-got-latent-season-2-watch-now",
+      "thumbnail": "api/thumbnails/indias-got-latent-season-2-watch-now.jpg",
+      "videoUrl": "videos",
+      "duration": 0,
+      "uploadDate": "2026-09-08T00:37:00.000Z",
+      "views": 0,
+      "channel": {
+        "name": "Unknown"
+      },
+      "tags": [
+        "tv",
+        "latent"
+      ],
+      "resolution": "1080p",
+      "category": "Uncategorized"
+    }
+  ]
+}
